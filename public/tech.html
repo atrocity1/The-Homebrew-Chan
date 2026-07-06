@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background: radial-gradient(circle at 50% 50%, #001f3f 0%, #000a14 60%, #000000 100%); min-height: 100vh; color: #d1d5db; font-family: 'Segoe UI', sans-serif; cursor: url('https://www.rw-designer.com/cursor-view/23165.png'), auto !important; }
+        .panel { background: rgba(0, 0, 0, 0.6); border: 1px solid #0055aa; border-radius: 8px; padding: 20px; }
+        .hbc-button { background: linear-gradient(180deg, #5da5e5 0%, #2e7ac0 50%, #1e5a90 100%); border: 1px solid #ffffff; border-radius: 12px; padding: 8px 25px; font-weight: 700; text-transform: uppercase; color: white; cursor: pointer; box-shadow: 0 4px 6px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.4); transition: all 0.2s; }
+        .hbc-button:hover { background: linear-gradient(180deg, #7ec0f7 0%, #4a9ad6 50%, #2974b5 100%); box-shadow: 0 0 10px rgba(93, 165, 229, 0.6), inset 0 1px 0 rgba(255,255,255,0.6); }
+    </style>
+</head>
+<body class="pt-6 p-8">
+    <div class="mb-4 flex justify-center">
+        <img src="https://pbs.twimg.com/media/C8m230CXUAEjKt1.jpg" class="w-[600px] h-[150px] object-cover object-[center_20%] rounded-lg border border-blue-500 shadow-2xl">
+    </div>
+    <h1 class="text-center text-3xl font-bold mb-6 italic text-blue-400">/tech/ - Tecnologia</h1>
+    <div class="flex gap-6">
+        <aside class="w-64"><div class="panel"><h3 class="font-bold border-b border-blue-900 pb-2 mb-2">BOARDS</h3><a href="rules.html" class="block hover:text-white">Regras Globais</a><a href="b.html" class="block hover:text-white">/b/ - Aleatório</a><a href="tech.html" class="block text-blue-300 hover:text-white">/tech/ - Tecnologia</a></div></aside>
+        <main class="flex-1 panel"><form action="/postar" method="POST" class="mb-8 border-b border-blue-900 pb-6"><textarea class="w-full bg-black/40 border border-blue-800 p-3 rounded text-white" placeholder="O que há de novo na tecnologia?"></textarea><button type="submit" class="mt-2 hbc-button">POSTAR</button></form></main>
+    </div>
+</body>
+</html>

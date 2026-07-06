@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: radial-gradient(circle at 50% 50%, #001f3f 0%, #000a14 60%, #000000 100%);
+            min-height: 100vh;
+            color: #d1d5db;
+            font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+            cursor: url('https://www.rw-designer.com/cursor-view/23165.png'), auto !important;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .hbc-button {
+            width: 450px; padding: 18px; text-align: center; font-weight: 800; text-transform: uppercase;
+            background: rgba(0, 0, 0, 0.7); border: 2px solid rgba(255, 255, 255, 0.1); border-radius: 40px;
+            box-shadow: inset 0 1px 1px rgba(255,255,255,0.2), 0 5px 15px rgba(0,0,0,0.8);
+            transition: all 0.3s ease;
+        }
+        .hbc-button:hover { background: linear-gradient(180deg, #003366 0%, #000f1f 100%); border: 2px solid #0055aa; box-shadow: 0 0 20px #003366; color: #ffffff; transform: scale(1.02); }
+    </style>
+</head>
+<body>
+    <h1 class="text-gray-400 text-4xl font-bold mb-12 tracking-[0.2em] uppercase">The Homebrew Chan</h1>
+    <div class="space-y-6">
+        <a href="b.html" class="block hbc-button">/b/ - Aleatório</a>
+        <a href="tech.html" class="block hbc-button">/tech/ - Tech</a>
+        <a href="home.html" class="block hbc-button">/home/ - Início</a>
+        <a href="rules.html" class="block hbc-button">/rules/ - Regras</a>
+    </div>
+</body>
+</html>
